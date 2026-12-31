@@ -1,0 +1,140 @@
+@import "tailwindcss";
+
+:root {
+  /* Sanctuary Earth & Warm Stone — 눈부심(백색 광원)을 완전히 배제한 저채도 천연 석재·엄버 팔레트 */
+  --umber-deepest: #161412;
+  --umber-dark: #1e1b18;
+  --umber-card: #282420;
+  --umber-elevated: #322d28;
+
+  --stone-mid: #d8d0c4;
+  --stone-soft: #e2dcd1;
+  --stone-card: #ebe6dd;
+  --stone-input: #efeae2;
+  --stone-border: #bfb6a7;
+
+  --ink-umber: #1e1c19;
+  --ink-body: #423e38;
+  --ink-muted: #666057;
+
+  --parchment-text: #efeae1;
+  --parchment-sub: #c7c0b4;
+  --parchment-muted: #9b9387;
+
+  --bronze-warm: #a6866b;
+  --bronze-deep: #8b6f56;
+  --moss-muted: #3d4a3d;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--stone-soft);
+  color: var(--ink-umber);
+  font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+    "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  letter-spacing: -0.015em;
+  overflow-x: hidden;
+  word-break: keep-all;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* 고운바탕 — 서정적이고 깊이 있는 세리프 헤드라인 */
+.font-serif-kr {
+  font-family: var(--font-serif), "Gowun Batang", "Batang", Georgia, serif;
+  letter-spacing: -0.025em;
+}
+
+/* 에디토리얼 숫자 및 연도 표기 */
+.font-editorial-num {
+  font-family: var(--font-en), "Cormorant Garamond", Georgia, serif;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 섹션 배경 리듬 클래스 (화이트 제로) */
+.band-umber-deep {
+  background-color: #1c1916;
+  color: #efeae1;
+}
+
+.band-umber-soft {
+  background-color: #23201c;
+  color: #efeae1;
+}
+
+.band-forest-dark {
+  background-color: #191e1a;
+  color: #efeae1;
+}
+
+.band-sandstone {
+  background-color: #d8d0c4;
+  color: #1e1c19;
+}
+
+.band-travertine {
+  background-color: #e2dcd1;
+  color: #1e1c19;
+}
+
+.card-stone {
+  background-color: #ebe6dd;
+  border: 1px solid #c2b9aa;
+}
+
+.card-umber {
+  background-color: #27231f;
+  border: 1px solid rgba(199, 192, 180, 0.16);
+}
+
+/* 사진 전체 채도·눈부심 완화 필터 */
+.img-calm {
+  filter: brightness(0.94) contrast(1.02) saturate(0.92);
+}
+
+/* 오디오 파형 애니메이션 */
+@keyframes eqBar {
+  0%, 100% {
+    transform: scaleY(0.28);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-eq-1 {
+  animation: eqBar 1.1s ease-in-out infinite;
+}
+.animate-eq-2 {
+  animation: eqBar 0.85s ease-in-out 0.15s infinite;
+}
+.animate-eq-3 {
+  animation: eqBar 1.25s ease-in-out 0.3s infinite;
+}
+.animate-eq-4 {
+  animation: eqBar 0.95s ease-in-out 0.2s infinite;
+}
+
+/* 커스텀 스크롤바 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #23201c;
+}
+::-webkit-scrollbar-thumb {
+  background: #6e665c;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a6866b;
+}

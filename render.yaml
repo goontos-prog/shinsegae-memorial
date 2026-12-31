@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: shinsegae-memorial
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm run start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: NEXT_PUBLIC_KAKAO_JS_KEY
+        sync: false
