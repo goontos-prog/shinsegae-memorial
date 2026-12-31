@@ -94,7 +94,7 @@ export default function SiteFooter() {
             </li>
             <li>
               <Link href="/#future-life" className="hover:text-[#efeae1] transition-colors">
-                사계절 정기 헌화 구독 · 음악회
+                일영 다실 카페 · 1회 실비 헌화(3만원)
               </Link>
             </li>
             <li>

@@ -31,7 +31,7 @@ export default function SiteHeader({ variant = "home" }: SiteHeaderProps) {
     { label: "안치공간·비용", href: "/#collections" },
     { label: "목소리·SNS 유산", href: "/#voice-archive" },
     { label: "구역 안내도", href: "/#mastermap" },
-    { label: "사계절 문화·돌봄", href: "/#future-life" },
+    { label: "장흥 다실·실비헌화", href: "/#future-life" },
     { label: "고객지원·오시는길", href: "/#visit" },
   ];
 
