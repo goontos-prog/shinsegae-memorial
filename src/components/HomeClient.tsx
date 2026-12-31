@@ -188,8 +188,8 @@ export default function HomeClient({ initialStore }: HomeClientProps) {
       minTotal: matchedTier.minManwon,
       maxTotal: matchedTier.maxManwon,
       annualCareText: estCare
-        ? "못 오시는 날만 1회 단건 30,000원 (약정 없음)"
-        : "기본 관리비 포함 (추가 비용 0원)",
+        ? "필요 시 1회 30,000원 신청 가능"
+        : "직접 방문 기준",
       relocationText: estRelocation
         ? "기존 선산 개장·이장 행정 및 수습 포함"
         : "신규 안치 · 사전 준비",
@@ -201,7 +201,7 @@ export default function HomeClient({ initialStore }: HomeClientProps) {
     setLeadUnits(estimatorResult.tier.capacityLabel);
     setLeadBudget(estimatorResult.tier.priceRange);
     const extras = [
-      estCare ? "부득이한 날 1회 생화 대리 헌화(3만원) 안내 희망" : "",
+      estCare ? "기일·명절 1회 생화 대리 헌화(30,000원) 안내 희망" : "",
       estRelocation ? "기존 선산 개장·이장 상담 포함" : "",
     ]
       .filter(Boolean)
@@ -1336,7 +1336,7 @@ export default function HomeClient({ initialStore }: HomeClientProps) {
                           : "bg-[#dfd8cc] border-[#b8ae9e] text-[#666057]"
                       }`}
                     >
-                      <span>못 오시는 날 1회 생화 헌화 (단건 3만원)</span>
+                      <span>기일 · 명절 1회 생화 대리 헌화 (30,000원)</span>
                       <span>{estCare ? "안내 포함" : "선택 안 함"}</span>
                     </button>
                     <button
@@ -1382,11 +1382,11 @@ export default function HomeClient({ initialStore }: HomeClientProps) {
 
                 <div className="divide-y divide-white/10 border-t border-b border-white/10 text-xs">
                   <div className="py-2.5 flex justify-between">
-                    <span className="text-[#9b9387]">기본 조경 · 추모관 · 다실 20% 할인</span>
-                    <span className="text-[#d8c3a5]">기본 관리비 내 무상 포함</span>
+                    <span className="text-[#9b9387]">기본 조경 · 추모관 · 다실 우대</span>
+                    <span className="text-[#d8c3a5]">기본 관리 포함</span>
                   </div>
                   <div className="py-2.5 flex justify-between">
-                    <span className="text-[#9b9387]">원거리 1회 대리 헌화</span>
+                    <span className="text-[#9b9387]">기일 1회 대리 헌화</span>
                     <span>{estimatorResult.annualCareText}</span>
                   </div>
                   <div className="py-2.5 flex justify-between">
@@ -1430,15 +1430,15 @@ export default function HomeClient({ initialStore }: HomeClientProps) {
                 <div className="flex items-baseline gap-3 mb-2">
                   <span className="font-editorial-num text-lg text-[#c4a47c]">05</span>
                   <span className="text-xs tracking-[0.16em] text-[#b8ae9f]">
-                    장흥 솔숲 다실 카페 & 가족 편의 공간
+                    일영의 숲 다실(茶室) & 가족 모임
                   </span>
                 </div>
                 <h2 className="font-serif-kr text-2xl sm:text-4xl font-normal text-[#f2ede4]">
-                  고인에게 과한 비용을 쓰는 대신, 찾아온 가족이 편안히 쉬어가는 숲
+                  그리운 이를 뵙고 난 뒤, 가족이 차 한 잔과 함께 온기를 나누는 숲
                 </h2>
               </div>
               <p className="text-xs sm:text-[13.5px] text-[#c7c0b4]">
-                성묘 가족뿐 아니라 주말 양주 장흥 나들이 방문객 누구나 편히 들르는 열린 다실입니다.
+                성묘 후 서둘러 발길을 돌리지 않도록 양주 장흥의 솔숲과 수변을 마주한 다실을 열어두고 있습니다.
               </p>
             </div>
 
@@ -1482,7 +1482,7 @@ export default function HomeClient({ initialStore }: HomeClientProps) {
                     }}
                     className="w-full py-3 bg-[#dfd8cc] text-[#181512] text-xs font-semibold hover:bg-[#efeae1] transition-colors"
                   >
-                    다실 · 모임 · 무료 기록 예약
+                    다실 · 가족 모임 예약하기
                   </button>
                 </div>
               ))}
@@ -1490,20 +1490,20 @@ export default function HomeClient({ initialStore }: HomeClientProps) {
           </div>
         </div>
 
-        {/* 하단: 부담 없는 관리비 기본 혜택 & 필요할 때만 쓰는 3만원 단건 실비 대행 */}
+        {/* 하단: 재단 기본 묘역 관리 및 기일·명절 1회 대리 헌화 지원 */}
         <div className="py-24 band-travertine border-b border-[#bfb6a7]">
           <div className="max-w-7xl mx-auto px-5 sm:px-8 space-y-10">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-[#bfb6a7] pb-5">
               <div>
                 <p className="text-xs font-semibold tracking-[0.14em] text-[#785c42] mb-1.5">
-                  과한 연간 구독 NO · 합리적인 유가족 실비 지원
+                  재단 기본 돌봄 & 기일 대리 헌화 안내
                 </p>
                 <h2 className="font-serif-kr text-2xl sm:text-3xl font-normal text-[#1e1c19]">
-                  기본 관리비만으로 충분하며, 못 오시는 날에만 꽃 한 다발 값(3만원)으로 대신 다녀옵니다
+                  평소에는 재단의 세심한 기본 관리로 안심하시고, 직접 오기 어려운 날에만 정성을 대신 전해 드립니다
                 </h2>
               </div>
               <p className="text-xs sm:text-[13px] text-[#4a453e]">
-                매년 수십만원씩 묶이는 정기결제 없이, 꼭 필요한 명절·기일에만 1회 단건으로 가볍게 신청하세요.
+                원하시는 기일이나 명절에 1회씩 편하게 신청하시면 헌화 후 현장 사진을 카카오톡으로 전해 드립니다.
               </p>
             </div>
 
@@ -1573,8 +1573,8 @@ export default function HomeClient({ initialStore }: HomeClientProps) {
                     }`}
                   >
                     {plan.id === "care-included"
-                      ? "유가족 기본 혜택 · 관리 문의"
-                      : "필요한 날 1회 단건 신청하기"}
+                      ? "유가족 예우 · 관리 안내 문의"
+                      : "대리 헌화 · 돌봄 신청하기"}
                   </button>
                 </div>
               ))}
@@ -2051,7 +2051,7 @@ export default function HomeClient({ initialStore }: HomeClientProps) {
 
             <div className="border-b border-[#c7beaf] pb-4">
               <p className="text-xs font-semibold text-[#785c42]">
-                {bookingModal.kind === "케어구독" ? "1회 단건 지원 · 혜택 문의" : "다실 · 가족 모임 예약"}
+                {bookingModal.kind === "케어구독" ? "기일 헌화 · 묘역 돌봄 신청" : "일영 다실 · 가족 모임 예약"}
               </p>
               <h3 className="font-serif-kr text-xl text-[#1e1c19] mt-1">
                 {bookingModal.itemName}

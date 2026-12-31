@@ -170,8 +170,8 @@ export default function AdminClient({ initialStore }: AdminClientProps) {
               재단법인 신세계공원 통합 운영실 (CMS)
             </h1>
             <p className="text-xs sm:text-[13px] text-[#4a453e]">
-              장시간 업무에도 눈이 편안한 어스톤 운영 화면입니다. 현장 답사 예약, 1회 단건 헌화·다실
-              모임 신청, 홈페이지 공지 및 추모관을 관리합니다.
+              장시간 업무에도 눈이 편안한 어스톤 운영 화면입니다. 현장 답사 예약, 대리 헌화 및 일영
+              다실 가족 모임 예약, 홈페이지 공지 및 추모관을 관리합니다.
             </p>
           </div>
 
@@ -196,11 +196,11 @@ export default function AdminClient({ initialStore }: AdminClientProps) {
             </p>
           </div>
           <div className="p-5 bg-[#e6e0d5] border border-[#b8ae9e]">
-            <p className="text-xs text-[#544e46]">1회 단건 헌화 · 다실 모임 예약</p>
+            <p className="text-xs text-[#544e46]">대리 헌화 · 다실 모임 예약</p>
             <p className="font-serif-kr text-3xl text-[#1e1c19] tabular-nums mt-1.5">
               {stats.totalServiceBookings}건
             </p>
-            <p className="text-xs text-[#544e46] mt-1">3만원 실비 헌화 및 가족 다과실</p>
+            <p className="text-xs text-[#544e46] mt-1">기일 생화 헌화 및 가족 다과실</p>
           </div>
           <div className="p-5 bg-[#e6e0d5] border border-[#b8ae9e]">
             <p className="text-xs text-[#544e46]">복원 음성 청취 · SNS 보존</p>
@@ -226,7 +226,7 @@ export default function AdminClient({ initialStore }: AdminClientProps) {
         <div className="flex flex-wrap gap-2 border-b border-[#b8ae9e] pb-3">
           {[
             { id: "leads" as const, label: "답사 · 분양 상담 관리" },
-            { id: "bookings" as const, label: "1회 단건 헌화 · 다실 모임 예약" },
+            { id: "bookings" as const, label: "대리 헌화 · 일영 다실 예약" },
             { id: "notices" as const, label: "홈페이지 공지사항 발행" },
             { id: "memorials" as const, label: "음성 · SNS 추모관 현황" },
           ].map((tab) => (
@@ -344,7 +344,7 @@ export default function AdminClient({ initialStore }: AdminClientProps) {
                 <div className="space-y-1.5">
                   <div className="flex items-center gap-2.5">
                     <span className="text-xs font-semibold text-[#785c42]">
-                      [{bk.kind === "케어구독" ? "1회 단건지원" : "다실·가족모임"}]
+                      [{bk.kind === "케어구독" ? "기일헌화·돌봄" : "다실·가족모임"}]
                     </span>
                     <span className="font-semibold text-sm text-[#1e1c19]">{bk.itemName}</span>
                     <span className="text-xs text-[#666057] tabular-nums">{bk.createdAt}</span>

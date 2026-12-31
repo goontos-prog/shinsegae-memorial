@@ -94,7 +94,7 @@ export default function SiteFooter() {
             </li>
             <li>
               <Link href="/#future-life" className="hover:text-[#efeae1] transition-colors">
-                일영 다실 카페 · 1회 실비 헌화(3만원)
+                일영 다실(茶室) · 기일 생화 헌화
               </Link>
             </li>
             <li>
